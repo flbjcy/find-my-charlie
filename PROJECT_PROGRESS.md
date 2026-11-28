@@ -1,6 +1,6 @@
 # FindMyCharlie: project progress
 
-**Jia Hao Liang · October 25-November 27, 2026 · all times Eastern**
+**Jia Hao Liang · October 25-November 28, 2026 · all times Eastern**
 **Live map:** https://flbjcy.github.io/find-my-charlie/  
 **Source:** https://github.com/flbjcy/find-my-charlie
 
@@ -65,7 +65,7 @@ Approximate Eastern times from project history; these date project changes, not 
 
 ## Hourly activity
 
-The charts in the PDF use a snapshot taken **November 28 at 1:08 AM ET**: **7,897 recorded page views**, **7,151 approximate visits**, and **755 lifetime community submissions**. The activity total is **767: submissions plus 12 user removals**. Older removals without saved times remain in the lifetime total only, without an invented hour. Hourly report bars show submissions, including unavailable reports. This PDF is static, not live data. Counts are saved in report-data/hourly-activity-2026-11-28T06-08-16Z.json.
+The charts in the PDF use a snapshot taken **November 28 at 2:56 PM ET**: **7,966 recorded page views**, **7,216 approximate visits**, and **762 lifetime community submissions**. The activity total is **774: submissions plus 12 user removals**. Older removals without saved times remain in the lifetime total only, without an invented hour. Hourly report bars show submissions, including unavailable reports. This PDF is static, not live data. Counts are saved in report-data/hourly-activity-2026-11-28T19-56-24Z.json.
 
 ## Measured snapshot
 
@@ -158,3 +158,7 @@ Moved My reports immediately left of + Report and matched its text, background a
 ## November 28, 2026, glowing pointer
 
 Thickened the curved My reports pointer and added a soft yellow glow, including its open arrowhead, while preserving its shape and responsive button alignment. Verified the rendered guide and the original station-display baseline. Refreshed static activity charts from actual counts captured November 28 at 1:08 AM ET.
+
+## November 28, 2026, archived My reports
+
+Added a gray Archived section below current My reports, with Report again to prefill a fresh firsthand observation. Retained browser ownership keys and backend receipts after removal. Original reports and timestamps remain preserved; every submission and actual user removal continues to count. Searched 290 snapshots and all 762 submissions for owner-requested recovery, retaining unverified candidates privately. Checked types, original station display, counter behavior and the empty-history dialog. A local end-to-end submission test was blocked by automatic approval review; no test report was created.
