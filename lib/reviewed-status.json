@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T20:02:46.577Z",
+  "checkedAt": "2026-11-29T22:01:10.135Z",
   "method": "Incremental browser review",
   "coverage": "Latest check: 19 accessible comments across 21 tracked threads. Incremental eligible-window check:19 readable comments across21 tracked threads;12 eligible deep pages loaded. IDs and exact text unchanged; no images. Older than168h excluded by policy. Daily expansion and discovery completed earlier today; full historical/deep coverage not claimed.",
   "reviewedCount": 19,
