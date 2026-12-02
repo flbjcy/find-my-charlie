@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-02T14:02:18.482Z",
+  "checkedAt": "2026-12-02T18:47:23.828Z",
   "method": "Incremental browser review",
-  "coverage": "Latest check: 20 accessible comments across 21 tracked threads. Daily expanded eligible-window catch-up: 20 accessible comments, nested controls and 13 deep pages checked; no eligible images. Older material excluded by policy; full historical coverage not claimed.",
-  "reviewedCount": 20,
+  "coverage": "Latest check: 12 accessible comments across 21 tracked threads. Incremental eligible-window catch-up: 12 accessible comments, 13 branch/deep pages checked. Older comments excluded by policy; daily expansion completed earlier today. Full historical coverage not claimed.",
+  "reviewedCount": 12,
   "cumulativeReviewedCount": 439,
   "cumulativeCountDefinition": "Distinct Reddit comment IDs reviewed across all saved checks; repeated checks and edits count once.",
   "displayedCount": 216,
