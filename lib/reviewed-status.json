@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-04T02:04:09.392Z",
+  "checkedAt": "2026-12-04T14:06:46.518Z",
   "method": "Incremental browser review",
-  "coverage": "Latest check: 4 accessible comments across 21 tracked threads. Incremental eligible-window check: 4 accessible comments including 2 nested replies. Older material excluded by policy; daily expansion completed earlier today. Full historical coverage not claimed.",
+  "coverage": "Latest check: 4 accessible comments across 21 tracked threads. Daily eligible-window review: 4 accessible comments including 2 nested replies. No eligible images or collapsed/deep branches observed. Older material excluded by policy; full historical coverage not claimed.",
   "reviewedCount": 4,
   "cumulativeReviewedCount": 439,
   "cumulativeCountDefinition": "Distinct Reddit comment IDs reviewed across all saved checks; repeated checks and edits count once.",
@@ -9,8 +9,8 @@
   "threadCount": 21,
   "fullCoverage": false,
   "olderReviewPending": false,
-  "lastExpandedReviewAt": "2026-12-03T13:58:19.595Z",
+  "lastExpandedReviewAt": "2026-12-04T14:06:46.518Z",
   "lastExpandedAccessibleCount": 4,
-  "lastExpandedDisplayedCount": 189,
-  "lastExpandedAttemptAt": "2026-12-03T13:58:19.595Z"
+  "lastExpandedDisplayedCount": 216,
+  "lastExpandedAttemptAt": "2026-12-04T14:06:46.518Z"
 }
