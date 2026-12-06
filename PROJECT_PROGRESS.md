@@ -1,6 +1,6 @@
 # FindMyCharlie: project progress
 
-**Jia Hao Liang · October 25-November 28, 2026 · all times Eastern**
+**Jia Hao Liang · October 25-December 6, 2026 · all times Eastern**
 **Live map:** https://flbjcy.github.io/find-my-charlie/  
 **Source:** https://github.com/flbjcy/find-my-charlie
 
@@ -65,7 +65,7 @@ Approximate Eastern times from project history; these date project changes, not 
 
 ## Hourly activity
 
-The charts in the PDF use a snapshot taken **November 28 at 2:56 PM ET**: **7,966 recorded page views**, **7,216 approximate visits**, and **762 lifetime community submissions**. The activity total is **774: submissions plus 12 user removals**. Older removals without saved times remain in the lifetime total only, without an invented hour. Hourly report bars show submissions, including unavailable reports. This PDF is static, not live data. Counts are saved in report-data/hourly-activity-2026-11-28T19-56-24Z.json.
+The charts in the PDF use a snapshot taken **December 6 at 9:01 AM ET**: **9,130 recorded page views**, **8,279 approximate visits**, and **859 lifetime community submissions**. The activity total is **871: submissions plus 12 user removals**. Older removals without saved times remain in the lifetime total only, without an invented hour. Hourly report bars show submissions, including unavailable reports. This PDF is static, not live data. Counts are saved in report-data/hourly-activity-2026-12-06T14-01-09Z.json.
 
 ## Measured snapshot
 
@@ -162,3 +162,8 @@ Thickened the curved My reports pointer and added a soft yellow glow, including 
 ## November 28, 2026, archived My reports
 
 Added a gray Archived section below current My reports, with Report again to prefill a fresh firsthand observation. Retained browser ownership keys and backend receipts after removal. Original reports and timestamps remain preserved; every submission and actual user removal continues to count. Searched 290 snapshots and all 762 submissions for owner-requested recovery, retaining unverified candidates privately. Checked types, original station display, counter behavior and the empty-history dialog. A local end-to-end submission test was blocked by automatic approval review; no test report was created.
+
+
+## December 6, 2026, store stock clarification
+
+Updated only the separate Charlie Service Center star with a visitor’s December 5 report that “Green Line cards” were out. Preserved uncertainty about the exact design and visit time, used the clearly labeled posting time, and linked the source. Kept the older stock and closure reports as dated history. No station stock, marker layout, opening zoom or report counts changed. Added the new Reddit thread to scheduled reviews. Refreshed the static PDF charts from actual anonymous counts captured December 6; these charts are a dated snapshot, not live data.

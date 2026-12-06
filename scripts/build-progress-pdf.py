@@ -22,7 +22,7 @@ from reportlab.platypus import BaseDocTemplate, Flowable, Frame, PageBreak, Page
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "PROJECT_PROGRESS.md"
 OUTPUT = ROOT / "public" / "findmycharlie-progress.pdf"
-HOURLY = ROOT / "report-data" / "hourly-activity-2026-11-28T19-56-24Z.json"
+HOURLY = ROOT / "report-data" / "hourly-activity-2026-12-06T14-01-09Z.json"
 
 pdfmetrics.registerFont(TTFont("Arial", "/System/Library/Fonts/Supplemental/Arial.ttf"))
 pdfmetrics.registerFont(TTFont("Arial-Bold", "/System/Library/Fonts/Supplemental/Arial Bold.ttf"))
@@ -178,7 +178,7 @@ class ProgressDoc(BaseDocTemplate):
         canvas.rect(0, h - .22 * inch, w, .22 * inch, stroke=0, fill=1)
         canvas.setFont("Arial", 7.5)
         canvas.setFillColor(MUTED)
-        canvas.drawString(.65 * inch, .35 * inch, "FindMyCharlie  •  project progress  •  October-November 2026")
+        canvas.drawString(.65 * inch, .35 * inch, "FindMyCharlie  •  project progress  •  October-December 2026")
         canvas.drawRightString(w - .65 * inch, .35 * inch, str(doc.page))
         canvas.restoreState()
 
