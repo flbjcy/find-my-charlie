@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-07T02:38:55.197997Z",
+  "checkedAt": "2026-12-07T20:26:29.175070Z",
   "method": "Incremental browser review",
-  "coverage": "Latest check: 7 accessible comments across 22 tracked threads. Incremental catch-up since the last successful review. Only originally posted comments within 168 hours were eligible; 1 new thank-you comment, no stock changes or eligible images. Existing eligible reply context checked; saved older parent context retained. Older comments and their controls/images excluded by policy; full historical coverage not claimed.",
+  "coverage": "Latest check: 7 accessible comments across 22 tracked threads. Daily eligible-window catch-up: 7 unchanged accessible comments including nested replies across 22 tracked threads. No eligible images or collapsed/deep controls observed. Saved older parent context retained. Older material excluded by policy; full historical coverage not claimed.",
   "reviewedCount": 7,
   "cumulativeReviewedCount": 443,
   "cumulativeCountDefinition": "Distinct Reddit comment IDs reviewed across all saved checks; repeated checks and edits count once.",
@@ -9,8 +9,8 @@
   "threadCount": 22,
   "fullCoverage": false,
   "olderReviewPending": false,
-  "lastExpandedReviewAt": "2026-12-06T14:04:23.052Z",
-  "lastExpandedAccessibleCount": 6,
-  "lastExpandedDisplayedCount": 211,
-  "lastExpandedAttemptAt": "2026-12-06T14:04:23.052Z"
+  "lastExpandedReviewAt": "2026-12-07T20:26:29.175070Z",
+  "lastExpandedAccessibleCount": 7,
+  "lastExpandedDisplayedCount": 219,
+  "lastExpandedAttemptAt": "2026-12-07T20:26:29.175070Z"
 }
