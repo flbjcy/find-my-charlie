@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-12-08T00:11:44.158476Z",
+  "checkedAt": "2026-12-08T16:10:43.807890Z",
   "method": "Incremental browser review",
-  "coverage": "Latest check: 6 accessible comments across 22 tracked threads. Incremental browser comparison: 6 unchanged eligible comments across 22 tracked threads, including eligible nested replies. No eligible images or collapsed controls observed. Saved older parent context retained; older comments excluded by policy, including the Nov 30 Haymarket comment which aged out. Full coverage not claimed.",
-  "reviewedCount": 6,
-  "cumulativeReviewedCount": 443,
+  "coverage": "Latest check: 10 accessible comments across 23 tracked threads. Daily eligible-window catch-up: 10 accessible eligible comments across 23 tracked threads, including 6 new comments in a new BPL discussion. No eligible comment images or collapsed controls observed. Original post image inspected at full resolution: map screenshot, no physical machine or new sighting. Saved older context retained; older material excluded by policy. Full historical coverage not claimed.",
+  "reviewedCount": 10,
+  "cumulativeReviewedCount": 449,
   "cumulativeCountDefinition": "Distinct Reddit comment IDs reviewed across all saved checks; repeated checks and edits count once.",
-  "displayedCount": 219,
-  "threadCount": 22,
+  "displayedCount": 225,
+  "threadCount": 23,
   "fullCoverage": false,
   "olderReviewPending": false,
-  "lastExpandedReviewAt": "2026-12-07T20:26:29.175070Z",
-  "lastExpandedAccessibleCount": 7,
-  "lastExpandedDisplayedCount": 219,
-  "lastExpandedAttemptAt": "2026-12-07T20:26:29.175070Z"
+  "lastExpandedReviewAt": "2026-12-08T16:10:43.807890Z",
+  "lastExpandedAccessibleCount": 10,
+  "lastExpandedDisplayedCount": 225,
+  "lastExpandedAttemptAt": "2026-12-08T16:10:43.807890Z"
 }
