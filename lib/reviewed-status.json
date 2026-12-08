@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-07T22:14:14.551935Z",
+  "checkedAt": "2026-12-08T00:11:44.158476Z",
   "method": "Incremental browser review",
-  "coverage": "Latest check: 7 accessible comments across 22 tracked threads. Incremental browser comparison: 7 unchanged eligible comments across 22 tracked threads, including eligible nested replies. No eligible images or collapsed controls observed. Saved older parent context retained; older comments excluded by policy. Full coverage not claimed.",
-  "reviewedCount": 7,
+  "coverage": "Latest check: 6 accessible comments across 22 tracked threads. Incremental browser comparison: 6 unchanged eligible comments across 22 tracked threads, including eligible nested replies. No eligible images or collapsed controls observed. Saved older parent context retained; older comments excluded by policy, including the Nov 30 Haymarket comment which aged out. Full coverage not claimed.",
+  "reviewedCount": 6,
   "cumulativeReviewedCount": 443,
   "cumulativeCountDefinition": "Distinct Reddit comment IDs reviewed across all saved checks; repeated checks and edits count once.",
   "displayedCount": 219,
