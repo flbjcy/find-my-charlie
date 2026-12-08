@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-08T18:00:05.432188Z",
+  "checkedAt": "2026-12-08T20:07:20.642946Z",
   "method": "Incremental browser review",
-  "coverage": "Latest check: 12 accessible comments across 23 tracked threads. Incremental browser review: 12 eligible comments across 23 tracked threads; 2 new comments, no edits or eligible comment images. One thank-you and one corroborating BPL store-negative assertion; no material map change. Existing eligible parent/reply context checked. Older material excluded by policy; full coverage not claimed.",
+  "coverage": "Latest check: 12 accessible comments across 23 tracked threads. Incremental browser comparison: 12 unchanged eligible comments across 23 tracked threads. No new or edited comments, eligible comment images, or eligible collapsed controls observed. Existing eligible parent/reply context checked. Older material excluded by policy; full coverage not claimed.",
   "reviewedCount": 12,
   "cumulativeReviewedCount": 451,
   "cumulativeCountDefinition": "Distinct Reddit comment IDs reviewed across all saved checks; repeated checks and edits count once.",
