@@ -65,7 +65,7 @@ Approximate Eastern times from project history; these date project changes, not 
 
 ## Hourly activity
 
-The charts in the PDF use a snapshot taken **December 10 at 10:25 AM ET**: **9,814 recorded page views**, **8,917 approximate visits**, and **943 lifetime community submissions**. The activity total is **958: submissions plus 15 user removals**. Older removals without saved times remain in the lifetime total only, without an invented hour. Hourly report bars show submissions, including unavailable reports. This PDF is static, not live data. Counts are saved in report-data/hourly-activity-2026-12-10T15-25-37Z.json.
+The charts in the PDF use a snapshot taken **December 10 at 1:02 PM ET**: **9,824 recorded page views**, **8,927 approximate visits**, and **945 lifetime community submissions**. The activity total is **960: submissions plus 15 user removals**. Older removals without saved times remain in the lifetime total only, without an invented hour. Hourly report bars show submissions, including unavailable reports. This PDF is static, not live data. Counts are saved in report-data/hourly-activity-2026-12-10T18-02-21Z.json.
 
 ## Measured snapshot
 
@@ -178,3 +178,8 @@ Updated only the separate service-center star with a dated comment reporting the
 Fixed the blank report popup after canceling the photo picker or selecting the same file again. File-input cancel events no longer dismiss the surrounding report form. Escape and close buttons invalidate pending photo checks consistently. Report and feedback requests now belong to the form session in which they started, so delayed results cannot close, clear, or replace a newly reopened form. Successful report ownership receipts are still retained even when the original form was closed.
 
 Verified the bubbling file-cancel event in a local browser harness, preserved machine text, delayed report and feedback responses across closing/reopening, and Escape dismissal. All harness submissions stayed local and used mocked responses. Added regression checks, checked TypeScript and the locked station-display baseline, and refreshed this static PDF from actual anonymous hourly counts.
+
+
+## December 10: store restock report
+
+Updated only the separate Charlie Service Center star with a visitor report that green BPL and all other colors were back in stock as of December 10. Exact visit time is unspecified; the popup separately labels the 10:00 AM ET posting time. Opened and inspected the 3783 by 2837 collection photograph: all eight card designs are visible, but no machine number, station entrance, or store-identifying signage. Preserved the earlier out-of-stock reports as history and kept all staffed-counter stock out of State station reports and counts. Daily catch-up covered 16 eligible comments across 23 tracked threads, expanded the nested replies, and searched both subreddits by recency. Refreshed the static PDF from actual anonymous hourly counts.
