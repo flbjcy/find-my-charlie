@@ -1,6 +1,6 @@
 # FindMyCharlie: project progress
 
-**Jia Hao Liang · October 25-December 8, 2026 · all times Eastern**
+**Jia Hao Liang · October 25-December 10, 2026 · all times Eastern**
 **Live map:** https://flbjcy.github.io/find-my-charlie/  
 **Source:** https://github.com/flbjcy/find-my-charlie
 
@@ -65,7 +65,7 @@ Approximate Eastern times from project history; these date project changes, not 
 
 ## Hourly activity
 
-The charts in the PDF use a snapshot taken **December 8 at 11:06 AM ET**: **9,571 recorded page views**, **8,692 approximate visits**, and **906 lifetime community submissions**. The activity total is **921: submissions plus 15 user removals**. Older removals without saved times remain in the lifetime total only, without an invented hour. Hourly report bars show submissions, including unavailable reports. This PDF is static, not live data. Counts are saved in report-data/hourly-activity-2026-12-08T16-06-05Z.json.
+The charts in the PDF use a snapshot taken **December 10 at 10:25 AM ET**: **9,814 recorded page views**, **8,917 approximate visits**, and **943 lifetime community submissions**. The activity total is **958: submissions plus 15 user removals**. Older removals without saved times remain in the lifetime total only, without an invented hour. Hourly report bars show submissions, including unavailable reports. This PDF is static, not live data. Counts are saved in report-data/hourly-activity-2026-12-10T15-25-37Z.json.
 
 ## Measured snapshot
 
@@ -171,3 +171,10 @@ Updated only the separate Charlie Service Center star with a visitor’s Decembe
 ## December 8, 2026, BPL store report
 
 Updated only the separate service-center star with a dated comment reporting the Public Library card out at the store. The comment does not establish a visit time or firsthand basis, so the popup says so and labels the posting time. Preserved the earlier December 5 stock report and older history. The new thread’s original image is a screenshot of this map, not a machine photo or a new sighting. An undated Forest Hills recollection was not imported. Station stock, counts, markers and opening zoom stay unchanged. Refreshed the static PDF charts from actual anonymous hourly counts.
+
+
+## December 10: photo-picker and dialog fixes
+
+Fixed the blank report popup after canceling the photo picker or selecting the same file again. File-input cancel events no longer dismiss the surrounding report form. Escape and close buttons invalidate pending photo checks consistently. Report and feedback requests now belong to the form session in which they started, so delayed results cannot close, clear, or replace a newly reopened form. Successful report ownership receipts are still retained even when the original form was closed.
+
+Verified the bubbling file-cancel event in a local browser harness, preserved machine text, delayed report and feedback responses across closing/reopening, and Escape dismissal. All harness submissions stayed local and used mocked responses. Added regression checks, checked TypeScript and the locked station-display baseline, and refreshed this static PDF from actual anonymous hourly counts.
