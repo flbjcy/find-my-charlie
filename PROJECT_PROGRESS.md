@@ -1,6 +1,6 @@
 # FindMyCharlie: project progress
 
-**Jia Hao Liang · October 25-December 10, 2026 · all times Eastern**
+**Jia Hao Liang · October 25-December 13, 2026 · all times Eastern**
 **Live map:** https://flbjcy.github.io/find-my-charlie/  
 **Source:** https://github.com/flbjcy/find-my-charlie
 
@@ -65,7 +65,7 @@ Approximate Eastern times from project history; these date project changes, not 
 
 ## Hourly activity
 
-The charts in the PDF use a snapshot taken **December 10 at 1:02 PM ET**: **9,824 recorded page views**, **8,927 approximate visits**, and **945 lifetime community submissions**. The activity total is **960: submissions plus 15 user removals**. Older removals without saved times remain in the lifetime total only, without an invented hour. Hourly report bars show submissions, including unavailable reports. This PDF is static, not live data. Counts are saved in report-data/hourly-activity-2026-12-10T18-02-21Z.json.
+The charts in the PDF use a snapshot taken **December 13 at 5:03 PM ET**: **10,212 recorded page views**, **9,287 approximate visits**, and **995 lifetime community submissions**. The activity total is **1,010: submissions plus 15 user removals**. Older removals without saved times remain in the lifetime total only, without an invented hour. Hourly report bars show submissions, including unavailable reports. This PDF is static, not live data. Counts are saved in report-data/hourly-activity-2026-12-13T22-03-46Z.json.
 
 ## Measured snapshot
 
@@ -183,3 +183,8 @@ Verified the bubbling file-cancel event in a local browser harness, preserved ma
 ## December 10: store restock report
 
 Updated only the separate Charlie Service Center star with a visitor report that green BPL and all other colors were back in stock as of December 10. Exact visit time is unspecified; the popup separately labels the 10:00 AM ET posting time. Opened and inspected the 3783 by 2837 collection photograph: all eight card designs are visible, but no machine number, station entrance, or store-identifying signage. Preserved the earlier out-of-stock reports as history and kept all staffed-counter stock out of State station reports and counts. Daily catch-up covered 16 eligible comments across 23 tracked threads, expanded the nested replies, and searched both subreddits by recency. Refreshed the static PDF from actual anonymous hourly counts.
+
+
+## December 13, 2026, 5 PM review update
+
+Added a firsthand Forest Hills green BPL sighting from December 12. Machine and Exit unknown; exact visit time unspecified, so the December 12, 4:53 PM posting time remains the ordering fallback. The comment says a machine expected to carry USS Constitution dispensed BPL; no machine-specific Constitution negative was inferred. Reviewed 15 eligible comments across 23 tracked threads, including nested replies, and reinspected the eligible collection photo at full resolution. Three prior comments aged out under the seven-day policy. Recency searches found no new eligible collectible thread. Refreshed static PDF charts from actual counts captured December 13 at 5:03 PM ET.
