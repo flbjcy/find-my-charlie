@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-12-14T02:03:00.052155Z",
+  "checkedAt": "2026-12-14T16:07:18.064922Z",
   "method": "Incremental browser review",
-  "coverage": "Latest check: 15 accessible comments across 23 tracked threads. Incremental eligible-window review: 15 accessible comments across all 23 tracked threads, two nested replies expanded. One new greeting excluded from map; 14 comments unchanged. One prior comment aged out. Images unchanged and not reopened; older material excluded by policy. Full coverage not claimed.",
-  "reviewedCount": 15,
-  "cumulativeReviewedCount": 458,
+  "coverage": "Latest check: 17 accessible comments across 23 tracked threads. Daily eligible-window review and catch-up across 23 tracked threads: 17 accessible comments, two new non-stock replies and 15 unchanged. Expanded two BPL replies and one new MIT reply; no eligible controls remain. Eligible collection image reinspected full resolution; no machine/location clues. Older comments excluded by policy; full historical coverage not claimed.",
+  "reviewedCount": 17,
+  "cumulativeReviewedCount": 460,
   "cumulativeCountDefinition": "Distinct Reddit comment IDs reviewed across all saved checks; repeated checks and edits count once.",
-  "displayedCount": 232,
+  "displayedCount": 234,
   "threadCount": 23,
   "fullCoverage": false,
   "olderReviewPending": false,
-  "lastExpandedReviewAt": "2026-12-13T22:05:21.993508Z",
-  "lastExpandedAccessibleCount": 15,
-  "lastExpandedDisplayedCount": 232,
-  "lastExpandedAttemptAt": "2026-12-13T22:05:21.993508Z"
+  "lastExpandedReviewAt": "2026-12-14T16:07:18.064922Z",
+  "lastExpandedAccessibleCount": 17,
+  "lastExpandedDisplayedCount": 234,
+  "lastExpandedAttemptAt": "2026-12-14T16:07:18.064922Z"
 }
