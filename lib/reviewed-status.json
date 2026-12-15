@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-15T20:53:02.206455Z",
+  "checkedAt": "2026-12-15T21:58:18.817782Z",
   "method": "Incremental browser review",
-  "coverage": "Latest check: 10 accessible comments across 23 tracked threads. Daily eligible-window review and missed-run catch-up: 10 accessible comments across all 23 tracked threads, all unchanged. Eight prior comments aged out. Expanded two BPL replies and one MIT reply; no remaining eligible controls. Full-resolution collection image reinspected; no machine or location clues. Older material excluded by policy; full historical coverage not claimed.",
+  "coverage": "Latest check: 10 accessible comments across 23 tracked threads. Incremental eligible-window review: 10 accessible comments across all 23 tracked threads, all unchanged. Expanded two BPL replies and one MIT reply; no remaining eligible controls. Original thread verified after initial loading delay. Images unchanged and not reopened; daily review completed earlier today. Older material excluded by policy; full coverage not claimed.",
   "reviewedCount": 10,
   "cumulativeReviewedCount": 461,
   "cumulativeCountDefinition": "Distinct Reddit comment IDs reviewed across all saved checks; repeated checks and edits count once.",
