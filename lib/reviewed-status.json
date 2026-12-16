@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-16T18:13:12.071674Z",
+  "checkedAt": "2026-12-16T18:21:19.177635Z",
   "method": "Incremental browser review",
-  "coverage": "Latest check: 9 accessible comments across 23 tracked threads. Daily eligible-window review: 9 accessible comments across all 23 tracked threads, all unchanged in IDs, original timestamps, edit markers, text, links and image URLs. Expanded two BPL replies and one MIT reply; no eligible controls remain. Reinspected 3783x2837 collection photo showing all eight designs, no machine number, entrance, signage or exact observation time. Older parents use saved context only; historical coverage not claimed.",
+  "coverage": "Latest check: 9 accessible comments across 23 tracked threads. Incremental eligible-window review: 9 accessible comments across all 23 tracked threads, unchanged IDs, original timestamps, edit markers, text, links and image URLs. Expanded two BPL replies and one MIT reply; no eligible controls remain. Images unchanged and not reopened; daily review completed earlier today. Older comments excluded by policy; full coverage not claimed.",
   "reviewedCount": 9,
   "cumulativeReviewedCount": 461,
   "cumulativeCountDefinition": "Distinct Reddit comment IDs reviewed across all saved checks; repeated checks and edits count once.",
