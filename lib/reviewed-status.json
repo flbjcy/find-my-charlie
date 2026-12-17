@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T01:44:46.231387Z",
+  "checkedAt": "2026-12-17T02:01:50.064959Z",
   "method": "Incremental browser review",
   "coverage": "Latest check: 9 accessible comments across 23 tracked threads. Incremental eligible-window review: 9 accessible comments across all 23 tracked threads, unchanged IDs, original timestamps, edit markers, text, links and image URLs. Expanded two BPL replies and one MIT reply; no eligible controls remain. Images unchanged and not reopened; daily review completed earlier today. Older comments excluded by policy; full coverage not claimed.",
   "reviewedCount": 9,
